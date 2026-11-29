@@ -2,6 +2,7 @@ name="maite"
 age=none
 city="plk"
 goal="JD"
-PRINT("MY NAME IS ",NAME)
-PRINT("I LIVE AT ",city,"CITY")
-PRINT("I LOVE PYTHON")
+print("MY NAME IS ",name)
+prin("I LIVE AT ",city,"CITY")
+print("I LOVE PYTHON")
+prin("my goal is to become a " ,goal)
